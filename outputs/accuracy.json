@@ -1,0 +1,374 @@
+{
+  "2000": {
+    "overall": 0.6056,
+    "kappa": 0.5267,
+    "producers": {
+      "Tree cover": 0.6444,
+      "Grassland & shrub": 0.7333,
+      "Cropland": 0.3111,
+      "Built-up": 0.15,
+      "Water": 0.9944,
+      "Wetland": 0.8
+    },
+    "users": {
+      "Tree cover": 0.5472,
+      "Grassland & shrub": 0.3275,
+      "Cropland": 0.56,
+      "Built-up": 0.871,
+      "Water": 0.9944,
+      "Wetland": 0.9351
+    },
+    "f1": {
+      "Tree cover": 0.5918,
+      "Grassland & shrub": 0.4528,
+      "Cropland": 0.4,
+      "Built-up": 0.2559,
+      "Water": 0.9944,
+      "Wetland": 0.8623
+    },
+    "matrix_rows_reference_cols_mapped": [
+      [
+        116,
+        50,
+        7,
+        1,
+        0,
+        6
+      ],
+      [
+        33,
+        132,
+        14,
+        0,
+        0,
+        1
+      ],
+      [
+        17,
+        102,
+        56,
+        3,
+        0,
+        2
+      ],
+      [
+        33,
+        97,
+        23,
+        27,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        179,
+        1
+      ],
+      [
+        13,
+        22,
+        0,
+        0,
+        1,
+        144
+      ]
+    ],
+    "overall_area_weighted": 0.6487,
+    "overall_grass_crop_merged": 0.713,
+    "n_train": 1082,
+    "n_test": 1080,
+    "landsat_scenes": 71,
+    "importance": {
+      "blue": 548.2523278588603,
+      "elevation": 668.185764790849,
+      "green": 562.7500654071167,
+      "mndwi": 570.4262265248921,
+      "ndbi": 595.2247205792402,
+      "ndvi": 554.7624222544588,
+      "ndvi_p10": 615.0506734516301,
+      "ndvi_p90": 608.055982398944,
+      "nir": 560.6862485179633,
+      "red": 572.2633928510405,
+      "slope": 581.2634505283855,
+      "swir1": 557.9646462968303,
+      "swir2": 597.1521080395238
+    }
+  },
+  "2010": {
+    "overall": 0.675,
+    "kappa": 0.61,
+    "producers": {
+      "Tree cover": 0.6444,
+      "Grassland & shrub": 0.7278,
+      "Cropland": 0.4056,
+      "Built-up": 0.4611,
+      "Water": 0.9944,
+      "Wetland": 0.8167
+    },
+    "users": {
+      "Tree cover": 0.6409,
+      "Grassland & shrub": 0.3797,
+      "Cropland": 0.5573,
+      "Built-up": 0.9326,
+      "Water": 0.9781,
+      "Wetland": 0.9735
+    },
+    "f1": {
+      "Tree cover": 0.6427,
+      "Grassland & shrub": 0.499,
+      "Cropland": 0.4695,
+      "Built-up": 0.6171,
+      "Water": 0.9862,
+      "Wetland": 0.8882
+    },
+    "matrix_rows_reference_cols_mapped": [
+      [
+        116,
+        54,
+        7,
+        0,
+        0,
+        3
+      ],
+      [
+        20,
+        131,
+        24,
+        4,
+        0,
+        1
+      ],
+      [
+        11,
+        94,
+        73,
+        2,
+        0,
+        0
+      ],
+      [
+        24,
+        49,
+        24,
+        83,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        179,
+        0
+      ],
+      [
+        9,
+        17,
+        3,
+        0,
+        4,
+        147
+      ]
+    ],
+    "overall_area_weighted": 0.6628,
+    "overall_grass_crop_merged": 0.7843,
+    "n_train": 1082,
+    "n_test": 1080,
+    "landsat_scenes": 196,
+    "importance": {
+      "blue": 545.0024194054463,
+      "elevation": 638.7861935301856,
+      "green": 546.5398962904392,
+      "mndwi": 576.3727313055708,
+      "ndbi": 570.4416947735137,
+      "ndvi": 527.2222789358202,
+      "ndvi_p10": 570.1974665856637,
+      "ndvi_p90": 591.3651009519631,
+      "nir": 530.4590336286604,
+      "red": 574.9316639337063,
+      "slope": 574.2156343109518,
+      "swir1": 549.2104948307682,
+      "swir2": 558.8471386847829
+    }
+  },
+  "2024": {
+    "overall": 0.7278,
+    "kappa": 0.6733,
+    "producers": {
+      "Tree cover": 0.75,
+      "Grassland & shrub": 0.7278,
+      "Cropland": 0.5,
+      "Built-up": 0.6278,
+      "Water": 0.9556,
+      "Wetland": 0.8056
+    },
+    "users": {
+      "Tree cover": 0.6853,
+      "Grassland & shrub": 0.4352,
+      "Cropland": 0.72,
+      "Built-up": 0.9187,
+      "Water": 0.9885,
+      "Wetland": 0.9062
+    },
+    "f1": {
+      "Tree cover": 0.7162,
+      "Grassland & shrub": 0.5447,
+      "Cropland": 0.5902,
+      "Built-up": 0.7459,
+      "Water": 0.9718,
+      "Wetland": 0.8529
+    },
+    "matrix_rows_reference_cols_mapped": [
+      [
+        135,
+        34,
+        4,
+        2,
+        0,
+        5
+      ],
+      [
+        29,
+        131,
+        15,
+        4,
+        0,
+        1
+      ],
+      [
+        6,
+        80,
+        90,
+        2,
+        0,
+        2
+      ],
+      [
+        10,
+        46,
+        11,
+        113,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        172,
+        7
+      ],
+      [
+        17,
+        10,
+        5,
+        1,
+        2,
+        145
+      ]
+    ],
+    "overall_area_weighted": 0.7032,
+    "overall_grass_crop_merged": 0.8157,
+    "n_train": 1082,
+    "n_test": 1080,
+    "landsat_scenes": 523,
+    "importance": {
+      "blue": 487.08688351414577,
+      "elevation": 531.009934163227,
+      "green": 464.4342362808696,
+      "mndwi": 463.2771704709781,
+      "ndbi": 485.5908886795865,
+      "ndvi": 456.13885696459454,
+      "ndvi_p10": 512.7883436816501,
+      "ndvi_p90": 512.7876298307914,
+      "nir": 469.4196428513282,
+      "red": 458.8734522905106,
+      "slope": 454.21452555804785,
+      "swir1": 469.16667450911444,
+      "swir2": 462.7881579146259
+    }
+  },
+  "dynamic_world_2024": {
+    "overall": 0.3547,
+    "kappa": 0.1744,
+    "producers": {
+      "Tree cover": 0.4324,
+      "Grassland & shrub": 0.6573,
+      "Cropland": 0.3058,
+      "Built-up": 0.0519,
+      "Water": 0.8512,
+      "Wetland": 0.7244
+    },
+    "users": {
+      "Tree cover": 0.5839,
+      "Grassland & shrub": 0.2242,
+      "Cropland": 0.3219,
+      "Built-up": 0.6746,
+      "Water": 0.9878,
+      "Wetland": 0.0736
+    },
+    "f1": {
+      "Tree cover": 0.4968,
+      "Grassland & shrub": 0.3343,
+      "Cropland": 0.3136,
+      "Built-up": 0.0965,
+      "Water": 0.9144,
+      "Wetland": 0.1336
+    },
+    "matrix_rows_reference_cols_mapped": [
+      [
+        636713,
+        736729,
+        61533,
+        3218,
+        376,
+        34048
+      ],
+      [
+        30818,
+        496194,
+        187989,
+        17592,
+        140,
+        22140
+      ],
+      [
+        65012,
+        343376,
+        188619,
+        7405,
+        151,
+        12314
+      ],
+      [
+        356671,
+        633214,
+        147029,
+        62337,
+        80,
+        656
+      ],
+      [
+        896,
+        2616,
+        334,
+        1679,
+        81209,
+        8675
+      ],
+      [
+        310,
+        1251,
+        362,
+        175,
+        255,
+        6185
+      ]
+    ]
+  }
+}

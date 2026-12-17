@@ -1,0 +1,6 @@
+earthengine-api
+python-dotenv
+numpy
+scipy
+matplotlib
+folium
