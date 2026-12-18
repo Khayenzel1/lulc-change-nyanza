@@ -1,0 +1,3 @@
+# Generated outputs (folium web maps) are not source code
+*.html linguist-generated=true
+*.geojson linguist-generated=true
